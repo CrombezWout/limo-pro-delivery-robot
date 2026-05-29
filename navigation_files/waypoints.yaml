@@ -1,0 +1,35 @@
+waypoints:
+
+  
+ 
+  - name: "top right"
+    x: 1.993
+    y: 1.048
+    yaw: 0.0
+  
+  - name: "bottom right"
+    x: -7.537
+    y: -0.778
+    yaw: 0.0
+ 
+ 
+  - name: "right middle"
+    x: -2.637
+    y: 0.181
+    yaw: 0.0
+  - name: "left middle"
+    x: -3.607
+    y: 6.662
+    yaw: 0.0
+  - name: "middle middle"
+    x: -3.092
+    y: 3.072
+    yaw: 0.0
+  - name: "top left"
+    x: 0.689
+    y: 7.254
+    yaw: 0.0
+  - name: "top middle"
+    x: 1.26
+    y: 3.626
+    yaw: 0.0
